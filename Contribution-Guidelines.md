@@ -1,9 +1,9 @@
 Welcome to the Awesome-Addon-for-Elementor wiki!
 
-###How to use GitHub
+### How to use GitHub
 We use GitHub exclusively for well-documented bugs, feature requests and code contributions. Communication is always done in English.
 
-###I want to Contribute
+### I want to Contribute
 Community contributions are always welcome and help us remain the Number 1 WordPress Page Builder.
 
 There are many ways to contribute to Awesome Addon for Elementor:
